@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(181, 181, 181);
+}
+.tepa {
+
+
+    display: flex;
+    text-align: center;
+    justify-content: space-around;
+    font-size: 500;
+    width: 1300px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(55, 85, 233);
+    border-radius: 15px;
+
+
+}
+
+.container {
+    display: flex;
+    margin-top: 15px;
+    justify-content: center;
+    align-items: flex-start;
+    border-radius: 15px;
+}
+p {
+    font-weight: 570;
+    
+}
+
+
+.container-two {
+    margin-top: 15px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    
+    
+    
+}
